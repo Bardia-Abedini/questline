@@ -1,0 +1,149 @@
+{
+  "card": {
+    "label": "Guided tour",
+    "counter": "{{current}} of {{total}}",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "end": "End tour",
+    "keys": "Arrow keys move between steps. Esc ends the tour.",
+    "missing": "There is nothing to show here yet. The demo shows it with example data."
+  },
+  "chapters": {
+    "intro": "Welcome",
+    "today": "Today",
+    "add": "Adding a quest",
+    "quest": "Inside a quest",
+    "focus": "Focus",
+    "due": "Due dates",
+    "quests": "Quest lists",
+    "home": "Home",
+    "shop": "Shop",
+    "stats": "Stats",
+    "settings": "Settings",
+    "end": "Done"
+  },
+  "steps": {
+    "intro": {
+      "title": "This is Questline",
+      "body": "A task app for students and adults with ADHD. Tasks become quests with small steps, a focus timer and rewards right away."
+    },
+    "active": {
+      "title": "Active quests",
+      "body": "The quests you are working on now. At most three at a time, so this list never turns into the whole to-do pile."
+    },
+    "continue": {
+      "title": "Start in two taps",
+      "body": "The top quest shows its next step. Continue opens the focus timer on that step right away."
+    },
+    "energy": {
+      "title": "What should I do now?",
+      "body": "Tap how much energy you have, then ask. Questline picks one quest that fits your energy, due dates and priorities."
+    },
+    "daily": {
+      "title": "Daily quests",
+      "body": "Three small optional goals each day for some extra gold. Skipping them costs nothing."
+    },
+    "capture": {
+      "title": "Quick capture",
+      "body": "Press + or the Q key anywhere to save a thought in one line. It waits in the Inbox until you sort it."
+    },
+    "form_steps": {
+      "title": "Small steps",
+      "body": "A new quest can be split into steps. The first step should take less than five minutes, so starting feels easy."
+    },
+    "form_details": {
+      "title": "Guess, priority, difficulty and due date",
+      "body": "Guess how long it will take. Priority sets the order of Active quests. Difficulty, from E to S, sets how much XP and gold it pays."
+    },
+    "form_ai": {
+      "title": "Break it down",
+      "body": "Type a quest name and AI suggests a few small steps you can edit. In the demo the answers are examples."
+    },
+    "detail_steps": {
+      "title": "Guess and actual time",
+      "body": "Each finished step shows your guess next to the time it really took. Over time Questline learns how far off your guesses usually are."
+    },
+    "stuck": {
+      "title": "I'm stuck",
+      "body": "When a step feels too big to start, this splits it into smaller ones."
+    },
+    "boss": {
+      "title": "Boss quests",
+      "body": "A quest left untouched for two weeks, or any S-rank quest, can become a boss. Each finished step takes away health, and beating it pays a bigger bonus."
+    },
+    "focus_timer": {
+      "title": "Focus mode",
+      "body": "Everything else hides: the step, the timer and a few buttons. If a thought pulls you away, I got distracted parks it in the Inbox."
+    },
+    "focus_done": {
+      "title": "Finish the step",
+      "body": "Press Done when the step is finished. XP and gold arrive right away, and enough XP raises your level."
+    },
+    "overdue": {
+      "title": "When a due date passes",
+      "body": "Questline asks once: can this still be done? Yes keeps it, No moves it to the archive. No red marks and no lost XP."
+    },
+    "backlog": {
+      "title": "Backlog",
+      "body": "Quests wait here until you start them. Search and filters find one by category, tag, priority or difficulty."
+    },
+    "recurring": {
+      "title": "Repeating quests",
+      "body": "A quest can repeat daily, weekly or on chosen days. The next one appears by itself, and missed ones never pile up."
+    },
+    "inbox": {
+      "title": "Inbox",
+      "body": "Quick captures and distraction notes land here. Sort each one into a quest when you have a minute."
+    },
+    "done": {
+      "title": "Done and Archive",
+      "body": "Finished quests show the guess next to the actual time. The Archive keeps quests you let go of; nothing is deleted."
+    },
+    "templates": {
+      "title": "Templates",
+      "body": "Save any quest as a template. A new quest made from it comes with its steps already filled in."
+    },
+    "home": {
+      "title": "Adventurer and cottage",
+      "body": "Gold buys outfits, decorations and a pet for the cottage. Pets never get sad or sick."
+    },
+    "achievements": {
+      "title": "Badges",
+      "body": "Badges for milestones like the first quest, ten focus sessions or a defeated boss. Locked ones show how close you are."
+    },
+    "rewards": {
+      "title": "Your own rewards",
+      "body": "Add real-life treats and give each a gold price. A bought treat waits here until you enjoy it."
+    },
+    "cosmetics": {
+      "title": "Cosmetics and power-ups",
+      "body": "New looks unlock as your level goes up. Power-ups help for a while, like a potion that doubles XP for one focus session."
+    },
+    "stats": {
+      "title": "Stats",
+      "body": "Focus time per day, the time of day you focus best, when distractions happen and how close your guesses are."
+    },
+    "recap": {
+      "title": "Weekly recap",
+      "body": "A short summary of last week that lists only what went well."
+    },
+    "appearance": {
+      "title": "Language, theme and accessibility",
+      "body": "Switch to Persian (right to left, with the Persian calendar), dark mode, larger text, a dyslexia-friendly font or less motion."
+    },
+    "focus_settings": {
+      "title": "Focus settings",
+      "body": "Timer and break length, an optional start pledge, and a nudge when you leave the app during a session."
+    },
+    "account": {
+      "title": "Account and sync",
+      "body": "An account is optional. Without one, everything stays on this device. With one, your data syncs between your devices."
+    },
+    "end": {
+      "title": "That's the tour",
+      "body": "You can take it again from Settings at any time.",
+      "body_demo": "You can take it again from the demo bar. Exit demo goes back to your own data."
+    }
+  }
+}

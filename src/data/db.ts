@@ -26,6 +26,7 @@ import type {
   Tag,
   UserReward,
 } from './types';
+import { DEMO_DB_NAME, isDemoMode } from './demo';
 
 export const DB_NAME = 'questline';
 
@@ -133,4 +134,5 @@ export const SINGLETON_TABLES = [
 ] as const;
 export type SingletonTableName = (typeof SINGLETON_TABLES)[number];
 
-export const db = new QuestlineDB();
+/** The player's database, or the separate demo database in demo mode (see ./demo.ts). */
+export const db = new QuestlineDB(isDemoMode() ? DEMO_DB_NAME : DB_NAME);

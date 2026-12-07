@@ -1,7 +1,9 @@
 import { lazy, Suspense } from 'react';
 import { Outlet } from 'react-router';
+import { DemoBarSlot } from '@/features/demo/slots';
 import { RewardEffectsSlot } from '@/features/game/slots';
 import { OnboardingGate } from '@/features/onboarding/slots';
+import { TourSlot } from '@/features/tour/slots';
 import { Toaster } from '@/ui';
 import { InstallPrompt } from './pwa/InstallPrompt';
 import { UpdatePrompt } from './pwa/UpdatePrompt';
@@ -16,6 +18,8 @@ export function Root() {
       <InstallPrompt />
       <RewardEffectsSlot />
       <OnboardingGate />
+      <DemoBarSlot />
+      <TourSlot />
     </>
   );
 }

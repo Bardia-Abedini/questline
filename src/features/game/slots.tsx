@@ -14,6 +14,22 @@ import { DailyQuests } from './ui/DailyQuests';
  */
 export { equipAvatar, setDisplayName } from './logic/looks';
 
+/**
+ * For the demo seed (features/demo): it fills the shop, cottage, badges and daily quests
+ * through the same operations the screens use, so prices, levels and rewards stay valid.
+ */
+export { equipCosmetic, setTitle } from './logic/looks';
+export {
+  buyCosmetic,
+  buyPowerUp,
+  buyUserReward,
+  createUserReward,
+  redeemUserReward,
+} from './logic/shop';
+export { activateLuckyCharm } from './logic/powerUps';
+export { checkAchievements } from './logic/achievements';
+export { evaluateDailyQuests } from './logic/dailyQuests';
+
 /** The player's real avatar, round, at any size (header badge). */
 export function AvatarBadge({ size = 40 }: { size?: number }) {
   const { t } = useTranslation('common');

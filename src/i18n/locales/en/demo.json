@@ -1,0 +1,175 @@
+{
+  "banner": {
+    "region": "Demo controls",
+    "label": "Demo mode",
+    "hint": "Example data. Your own data is not touched.",
+    "tour": "Start tour",
+    "reset": "Reset demo",
+    "exit": "Exit demo"
+  },
+  "offer": {
+    "title": "Want a guided tour?",
+    "body": "It shows every feature step by step. You can stop at any time.",
+    "start": "Start tour",
+    "later": "Not now"
+  },
+  "reset": {
+    "title": "Reset the demo?",
+    "body": "The example data goes back to how it started. Your own data is not affected.",
+    "confirm": "Reset demo",
+    "cancel": "Cancel"
+  },
+  "settings": {
+    "try": "Try the demo",
+    "try_hint": "Opens Questline with example data in this tab. Your own data stays as it is.",
+    "tour": "Take the tour",
+    "tour_hint": "A step-by-step walk through every feature.",
+    "exit": "Exit demo",
+    "exit_hint": "You are looking at example data. Exit to go back to your own."
+  },
+  "seed": {
+    "name": "Sam",
+    "tags": {
+      "exam": "exam",
+      "reading": "reading",
+      "errand": "errand"
+    },
+    "quests": {
+      "essay": {
+        "title": "Write history essay",
+        "notes": "About the causes of the First World War. 800 words.",
+        "steps": [
+          "Open a doc and write the title",
+          "Find three sources",
+          "Write the outline",
+          "Write the first draft"
+        ]
+      },
+      "biology": {
+        "title": "Study for biology quiz",
+        "steps": [
+          "Read the chapter 4 notes",
+          "Make flashcards for cell parts",
+          "Quiz myself with the flashcards",
+          "Redo the practice questions",
+          "Go over my mistakes"
+        ]
+      },
+      "dentist": {
+        "title": "Book dentist appointment",
+        "steps": ["Call the dentist's office"]
+      },
+      "desk": {
+        "title": "Clean my desk",
+        "steps": [
+          "Clear the papers off the desk",
+          "Wipe the desk",
+          "Put the books back on the shelf"
+        ]
+      },
+      "guitar": {
+        "title": "Practice guitar chords",
+        "steps": ["Tune the guitar", "Play G, C and D for 15 minutes"]
+      },
+      "novel5": {
+        "title": "Read chapter 5 of the novel",
+        "steps": ["Read the first half", "Read the second half"]
+      },
+      "plants": {
+        "title": "Water the plants",
+        "steps": ["Fill the watering can", "Water every plant"]
+      },
+      "library": {
+        "title": "Return library books",
+        "steps": ["Put the books in my bag", "Drop them off at the library"]
+      },
+      "coach": {
+        "title": "Email the coach about Saturday practice"
+      },
+      "ink": {
+        "title": "Buy printer ink"
+      },
+      "math": {
+        "title": "Math worksheet 3",
+        "steps": ["Do questions 1 to 5", "Do questions 6 to 10"]
+      },
+      "revision": {
+        "title": "Revise for the math test",
+        "steps": ["Redo the homework problems", "Make a formula sheet", "Do a practice test"]
+      },
+      "laundry": {
+        "title": "Do the laundry",
+        "steps": ["Start the washing machine", "Hang the clothes to dry"]
+      },
+      "signup": {
+        "title": "Fill in the club sign-up form",
+        "steps": ["Fill in the form and send it"]
+      },
+      "lab": {
+        "title": "Lab report: plant growth",
+        "steps": [
+          "Copy the results into a table",
+          "Make the graph",
+          "Write the method",
+          "Write the conclusion"
+        ]
+      },
+      "bathroom": {
+        "title": "Clean the bathroom",
+        "steps": ["Clean the sink and mirror", "Clean the shower"]
+      },
+      "plan": {
+        "title": "Make a study plan for finals",
+        "steps": ["List every exam and its date", "Split the topics across the weeks"]
+      },
+      "gift": {
+        "title": "Pick a birthday gift for my sister",
+        "steps": ["Write down three ideas", "Order the gift online"]
+      },
+      "novel3": {
+        "title": "Read chapter 3 of the novel",
+        "steps": ["Read the first half", "Read the second half"]
+      },
+      "science": {
+        "title": "Science fair poster",
+        "steps": [
+          "Choose the topic",
+          "Do the experiment",
+          "Take photos of the results",
+          "Write the text for the poster",
+          "Put the poster together"
+        ]
+      },
+      "vocab": {
+        "title": "Spanish vocabulary list 6",
+        "steps": ["Write the words on cards", "Learn the cards"]
+      },
+      "juggle": {
+        "title": "Learn to juggle",
+        "steps": ["Watch a beginner video", "Practice with two balls"]
+      }
+    },
+    "templates": {
+      "review": {
+        "title": "Weekly review",
+        "steps": ["Check next week's calendar", "Clear the Inbox", "Pick three quests for Monday"]
+      },
+      "essay": {
+        "title": "School essay",
+        "steps": [
+          "Write the title",
+          "Find sources",
+          "Write the outline",
+          "Write the first draft",
+          "Proofread"
+        ]
+      }
+    },
+    "rewards": {
+      "ice_cream": "Ice cream from the corner shop",
+      "movie": "Movie night",
+      "book": "A new book",
+      "gaming": "An hour of gaming"
+    }
+  }
+}

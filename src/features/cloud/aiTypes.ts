@@ -4,6 +4,7 @@
  * current i18n language inside the client; callers never pass it.
  */
 import type { Difficulty, Priority } from '@/domain/types';
+import { isDemoMode } from '@/data/demo';
 
 export type AiStatus =
   /** Not signed in: AI needs an account. */
@@ -88,9 +89,10 @@ export function unavailableAiClient(status: Exclude<AiStatus, 'ready'>): AiClien
 /** localStorage flag that switches on the deterministic mock (for e2e tests of AI flows). */
 export const AI_MOCK_FLAG = 'ql.ai.mock';
 
+/** Also on in demo mode, so AI features can be shown without an account or real calls. */
 export function isAiMockEnabled(): boolean {
   try {
-    return globalThis.localStorage?.getItem(AI_MOCK_FLAG) === '1';
+    return isDemoMode() || globalThis.localStorage?.getItem(AI_MOCK_FLAG) === '1';
   } catch {
     return false;
   }

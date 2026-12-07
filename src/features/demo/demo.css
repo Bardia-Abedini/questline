@@ -1,0 +1,13 @@
+/* Demo bar (DemoBar.tsx): on phones it sits above the tab bar, so pages get room below. */
+@media (width < 48rem) {
+  html[data-demo] #main {
+    padding-bottom: calc(var(--ql-tabbar-h) + env(safe-area-inset-bottom) + 4.5rem);
+  }
+  html[data-demo] [data-layout='fullscreen'] {
+    padding-bottom: 3.5rem;
+  }
+  /* Focus mode has no tab bar: the bar goes to the bottom edge. */
+  html[data-demo]:has([data-layout='fullscreen']) .ql-demo-bar {
+    bottom: env(safe-area-inset-bottom);
+  }
+}
