@@ -157,7 +157,7 @@ test('a quest with steps keeps them in order, and editing reorders them', async 
   await expect(stepList(page).getByRole('listitem')).toHaveText([/Proofread/, /Write intro/]);
 });
 
-test('the first-step hint offers a tiny first step without AI', async ({ page }) => {
+test('the first-step hint offers a short first step without AI', async ({ page }) => {
   await open(page, '/quests/new');
   await page.getByLabel('Quest name').fill('Clean the garage');
   await page.getByPlaceholder('e.g. Open the document').fill('Sort the boxes');
@@ -165,7 +165,7 @@ test('the first-step hint offers a tiny first step without AI', async ({ page })
   await page.getByPlaceholder('e.g. Open the document').press('Enter');
   await expect(page.getByText(/first step under 5 minutes/)).toBeVisible();
   await expect(page.getByRole('button', { name: 'Break it down for me' })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Add a tiny first step' }).click();
+  await page.getByRole('button', { name: 'Add a 2-minute first step' }).click();
   await expect(page.getByLabel('Step 1', { exact: true })).toBeFocused();
   await page.keyboard.type('Open the garage door');
   await expect(page.getByText(/first step under 5 minutes/)).toHaveCount(0);

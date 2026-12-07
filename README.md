@@ -1,6 +1,6 @@
 # Questline
 
-An RPG-style task app for people with ADHD: real tasks become quests made of tiny steps,
+An RPG-style task app for people with ADHD: each task is a quest split into steps,
 started in two taps, rewarded right away, and never punished. Installable web app (PWA),
 English and Persian (right to left, Jalali dates), light and dark, local-first.
 

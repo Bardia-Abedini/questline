@@ -3,7 +3,7 @@
 ## Context
 
 The repo `questline` is empty. We are building, from scratch, an RPG-style task app for
-students and adults with ADHD: real tasks become quests, split into tiny steps, started in
+students and adults with ADHD: tasks become quests split into steps, started in
 2 taps, rewarded instantly, and never punished. This plan fixes every product decision made
 with the user during planning, then describes how the build is delegated (senior developers,
 junior developers, and a lead who reviews only and writes no code).
@@ -126,7 +126,7 @@ junior developers, and a lead who reviews only and writes no code).
   Never asked twice, no red badges, no lost XP.
 
 ### 10. AI (server-side through a Supabase edge function, Claude API)
-- Break it down: on the add/edit form, proposes 3 to 7 tiny steps with guesses and quick
+- Break it down: on the add/edit form, proposes 3 to 7 short steps with guesses and quick
   flags, first step under 5 minutes. User edits, reorders, deletes, regenerates, then saves.
 - "I'm stuck" on a step: splits it smaller.
 - Auto priority and difficulty suggestions when adding a quest, always overridable.

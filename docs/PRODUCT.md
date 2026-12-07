@@ -2,7 +2,7 @@
 
 ## Pitch
 
-An RPG that replaces the real life tasks with in game quests. It breaks tasks that are hard to start into tiny steps and rewards the user instantly, so starting these tasks gets easier and feels like playing a game instead of a chore
+An RPG that replaces the real life tasks with in game quests. It breaks tasks that are hard to start into steps and rewards the user instantly, so starting these tasks gets easier and feels like playing a game instead of a chore
 
 ## Target user
 
