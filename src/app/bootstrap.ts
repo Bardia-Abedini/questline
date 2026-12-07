@@ -1,4 +1,5 @@
 import { ensureLocalData } from '@/data/bootstrap';
+import { prepareDemo } from '@/features/demo/setup';
 import { detectLanguage, initI18n, isLanguage, loadLanguage } from '@/i18n';
 import {
   applyInitialPreferences,
@@ -18,11 +19,14 @@ export async function bootstrap(): Promise<void> {
   const language = isLanguage(cached) ? cached : detectLanguage(navigator);
   await loadLanguage(language).catch((e: unknown) => console.error('[i18n] load', e));
   initI18n(language);
-  await ensureLocalData({
+  const local = {
     language,
     timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
     // A new database (first visit, or storage cleared) keeps the appearance cached on this device.
     settings: snapshotAsSettings(snapshot),
-  });
+  };
+  await ensureLocalData(local);
+  // Demo mode only: fills the separate demo database before the packages start.
+  await prepareDemo(local);
   setupFeatures();
 }

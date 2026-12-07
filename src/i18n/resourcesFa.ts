@@ -13,6 +13,8 @@ import fa_cloud from './locales/fa/cloud.json';
 import fa_stats from './locales/fa/stats.json';
 import fa_insights from './locales/fa/insights.json';
 import fa_onboarding from './locales/fa/onboarding.json';
+import fa_demo from './locales/fa/demo.json';
+import fa_tour from './locales/fa/tour.json';
 import type { Resources } from './resources';
 
 export const fa = {
@@ -27,4 +29,6 @@ export const fa = {
   stats: fa_stats,
   insights: fa_insights,
   onboarding: fa_onboarding,
+  demo: fa_demo,
+  tour: fa_tour,
 } satisfies Record<keyof Resources, object>;

@@ -14,6 +14,8 @@ import en_cloud from './locales/en/cloud.json';
 import en_stats from './locales/en/stats.json';
 import en_insights from './locales/en/insights.json';
 import en_onboarding from './locales/en/onboarding.json';
+import en_demo from './locales/en/demo.json';
+import en_tour from './locales/en/tour.json';
 
 export const resources = {
   en: {
@@ -28,6 +30,8 @@ export const resources = {
     stats: en_stats,
     insights: en_insights,
     onboarding: en_onboarding,
+    demo: en_demo,
+    tour: en_tour,
   },
 } as const;
 
