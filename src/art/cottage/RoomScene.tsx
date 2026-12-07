@@ -1,6 +1,6 @@
-import { useId, type FC } from 'react';
+import type { FC } from 'react';
 import '../art.css';
-import { INK, inkRoom, PALETTE } from '../style';
+import { PALETTE } from '../style';
 import { DECOR_ART, FLOOR_ART, PET_ART, WALLPAPER_ART } from './registry';
 import { PET_BOX, SLOT_BOXES, type DecorSlot } from './slots';
 import { FloorPlanks, WallCream } from './surfaces';
@@ -50,7 +50,6 @@ function Placed({ slot, id }: { slot: DecorSlot; id: string | null | undefined }
  * theme, a lamp-lit evening in the dark theme.
  */
 export function RoomScene({ look, highlight, title, className }: RoomSceneProps) {
-  const uid = useId().replace(/:/g, '');
   const Wallpaper = (look.wallpaper && WALLPAPER_ART[look.wallpaper]) || WallCream;
   const Floor = (look.floor && FLOOR_ART[look.floor]) || FloorPlanks;
   const Pet = look.pet ? PET_ART[look.pet] : undefined;
@@ -66,36 +65,22 @@ export function RoomScene({ look, highlight, title, className }: RoomSceneProps)
       focusable="false"
       preserveAspectRatio="xMidYMid meet"
     >
-      <defs>
-        <linearGradient id={`sky-${uid}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" style={{ stopColor: 'var(--qa-sky-top)' }} />
-          <stop offset="1" style={{ stopColor: 'var(--qa-sky-bottom)' }} />
-        </linearGradient>
-        <radialGradient id={`glow-${uid}`}>
-          <stop offset="0" style={{ stopColor: 'var(--qa-glow)' }} />
-          <stop offset="1" stopColor="#ffc878" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-
       <Wallpaper />
       {/* ceiling beam */}
       <rect x="0" y="0" width="360" height="10" fill={PALETTE.woodShade} />
-      <path d="M0 10 L360 10" stroke={INK} strokeWidth="1.5" />
+      <rect x="0" y="10" width="360" height="3" fill={PALETTE.bark} />
 
       {/* window */}
-      <path
-        d="M138 114 L138 56 Q138 32 180 32 Q222 32 222 56 L222 114 Z"
-        fill={PALETTE.woodLight}
-        {...inkRoom}
-      />
+      <path d="M138 114 L138 56 Q138 32 180 32 Q222 32 222 56 L222 114 Z" fill={PALETTE.wood} />
       <path
         d="M145 108 L145 58 Q145 39 180 39 Q215 39 215 58 L215 108 Z"
-        fill={`url(#sky-${uid})`}
-        {...inkRoom}
+        style={{ fill: 'var(--qa-sky-top)' }}
       />
+      {/* the sky is two flat bands: deeper above, paler near the horizon */}
+      <path d="M145 108 L145 84 L215 84 L215 108 Z" style={{ fill: 'var(--qa-sky-bottom)' }} />
       <g className="qa-day">
         <circle cx="201" cy="56" r="7.5" fill={PALETTE.honey} />
-        <g fill="#fff" opacity="0.9">
+        <g fill="#fff">
           <ellipse cx="160" cy="70" rx="9" ry="5" />
           <ellipse cx="168" cy="67" rx="7" ry="5" />
           <ellipse cx="196" cy="92" rx="8" ry="4" />
@@ -113,14 +98,13 @@ export function RoomScene({ look, highlight, title, className }: RoomSceneProps)
         </g>
         <path d="M150 104 Q165 90 180 98 Q195 88 210 100 L210 104 Z" fill="#4a4a6e" />
       </g>
-      <path d="M180 39 L180 108 M145 74 L215 74" stroke={PALETTE.woodLight} strokeWidth="3.5" />
-      <path d="M180 39 L180 108 M145 74 L215 74" stroke={INK} strokeWidth="1" opacity="0.4" />
-      <rect x="132" y="110" width="96" height="7" rx="3" fill={PALETTE.wood} {...inkRoom} />
+      <path d="M180 39 L180 108 M145 74 L215 74" stroke={PALETTE.wood} strokeWidth="4" />
+      <rect x="132" y="110" width="96" height="8" rx="3" fill={PALETTE.woodShade} />
 
       {/* floor and baseboard */}
       <Floor />
-      <rect x="0" y="164" width="360" height="7" fill={PALETTE.wood} />
-      <path d="M0 164 L360 164 M0 171 L360 171" stroke={INK} strokeWidth="1.2" />
+      <rect x="0" y="164" width="360" height="8" fill={PALETTE.wood} />
+      <rect x="0" y="169" width="360" height="3" fill={PALETTE.woodShade} />
 
       {/* evening: the room dims, the decorations stay lamp-lit */}
       <rect
@@ -140,8 +124,6 @@ export function RoomScene({ look, highlight, title, className }: RoomSceneProps)
         </g>
       )}
       <Placed slot="floor_front" id={look.slots.floor_front} />
-
-      <circle cx="180" cy="120" r="170" fill={`url(#glow-${uid})`} pointerEvents="none" />
 
       {hl && (
         <rect

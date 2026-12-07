@@ -14,7 +14,6 @@
   --qa-floor-shade: #c49668;
   --qa-floor-line: #b08257;
   --qa-baseboard: #c99a6b;
-  --qa-glow: rgb(255 236 190 / 0);
   --qa-room-tint: #ffffff;
   --qa-ground: #9cc781;
   --qa-ground-shade: #84b06b;
@@ -34,7 +33,6 @@
   --qa-floor-shade: #6a4a3c;
   --qa-floor-line: #573c30;
   --qa-baseboard: #5d4135;
-  --qa-glow: rgb(255 200 120 / 0.28);
   --qa-room-tint: #9488b8;
   --qa-ground: #4e6a55;
   --qa-ground-shade: #3f5847;
@@ -54,9 +52,10 @@
   display: none;
 }
 
-/* Soft light halo around lamps and candles (evening only). */
+/* Lamp and candle light in the evening: a flat, translucent pool of colour (no blur). */
 .qa-glow {
-  filter: blur(5px);
+  filter: none;
+  mix-blend-mode: screen;
 }
 
 /* Idle motion. Global reduced-motion rules in src/ui/styles.css stop these. */
