@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import { usePreferences } from '@/app/preferences/preferences';
 import { isDemoMode } from '@/data';
+import { useFormat } from '@/i18n/useFormat';
 import { Button, cx, IconButton, ProgressBar } from '@/ui';
 import {
   clipForDock,
@@ -50,6 +51,7 @@ function sameBox(a: Box | null, b: Box | null) {
  */
 export default function TourOverlay() {
   const { t } = useTranslation('tour');
+  const { number } = useFormat();
   const navigate = useNavigate();
   const index = useTour((s) => s.index);
   const reduceMotion = usePreferences((s) => s.resolved.reduceMotion);
@@ -227,7 +229,7 @@ export default function TourOverlay() {
   const cardStyle: CSSProperties =
     placement.kind === 'dock' ? {} : { top: placement.top, left: placement.left };
   const motion = !reduceMotion && 'transition-[top,left,width,height] duration-200 ease-out';
-  const counter = t('card.counter', { current: index + 1, total });
+  const counter = t('card.counter', { current: number(index + 1), total: number(total) });
   const title = t(`steps.${step.id}.title` as never) as string;
   const body = t(
     `steps.${step.id}.${step.id === 'end' && ctx?.demo ? 'body_demo' : 'body'}` as never,
@@ -263,7 +265,7 @@ export default function TourOverlay() {
         aria-labelledby={titleId}
         aria-describedby={bodyId}
         className={cx(
-          'fixed z-[65] flex flex-col gap-3 rounded-lg border-2 border-border bg-surface p-4 text-text shadow-[0_5px_0_var(--ql-lip)]',
+          'fixed z-[65] flex flex-col gap-2 rounded-lg sm:gap-3 border-2 border-border bg-surface p-4 text-text shadow-[0_5px_0_var(--ql-lip)]',
           docked
             ? cx(
                 'inset-x-3 mx-auto max-w-lg',
@@ -281,13 +283,16 @@ export default function TourOverlay() {
           </p>
           <IconButton icon="close" size="sm" label={t('card.end')} onClick={endTour} />
         </div>
-        <ProgressBar
-          value={index + 1}
-          max={total}
-          size="xs"
-          label={t('card.label')}
-          valueText={counter}
-        />
+        {/* Phones keep the card short; the counter above says the same. */}
+        <div className="hidden sm:block">
+          <ProgressBar
+            value={index + 1}
+            max={total}
+            size="xs"
+            label={t('card.label')}
+            valueText={counter}
+          />
+        </div>
         <div className="flex flex-col gap-1">
           <h2 id={titleId} className="text-lg font-black leading-snug">
             {title}

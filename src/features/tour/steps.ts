@@ -29,6 +29,7 @@ export type ChapterId =
   | 'add'
   | 'quest'
   | 'focus'
+  | 'due'
   | 'quests'
   | 'home'
   | 'shop'
@@ -191,9 +192,12 @@ export const STEPS: readonly TourStep[] = [
       return next ? focusPath({ stepId: next.id }) : null;
     },
     stay: inFocus,
+    // The whole focus column: the step, the timer and the buttons down to Stop.
     target: () => [
-      $('[data-testid="focus-timer"]'),
-      byText('main button', tx('focus:actions.distracted')),
+      $('main h1'),
+      byText('main button', tx('focus:actions.done')),
+      byText('main button', tx('focus:actions.pause')),
+      byText('main button', tx('focus:actions.stop')),
     ],
   },
   {
@@ -205,7 +209,7 @@ export const STEPS: readonly TourStep[] = [
   },
   {
     id: 'overdue',
-    chapter: 'quests',
+    chapter: 'due',
     route: '/',
     // Demo only: the seed holds the prompt back so it cannot interrupt the start.
     enter: (ctx) => (ctx.demo ? revealOverduePrompt() : undefined),

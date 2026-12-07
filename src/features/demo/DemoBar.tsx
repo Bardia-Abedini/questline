@@ -58,7 +58,7 @@ export function DemoBar() {
               </div>
             </div>
           )}
-          <div className="mx-auto flex max-w-3xl items-center gap-1 px-3 py-1.5 md:flex-col md:items-stretch md:gap-1 md:p-3">
+          <div className="mx-auto flex max-w-3xl items-center gap-1 px-3 pb-2.5 pt-1.5 md:flex-col md:items-stretch md:gap-1 md:p-3">
             <p className="flex min-w-0 flex-1 items-center gap-2 text-sm font-extrabold md:flex-none">
               <Icon name="eye" className="shrink-0 text-primary" />
               <span className="truncate">{t('banner.label')}</span>

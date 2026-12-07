@@ -87,8 +87,8 @@ const clamp = (value: number, min: number, max: number) =>
   Math.min(Math.max(value, min), Math.max(min, max));
 
 /**
- * Where the card goes. Phones dock it to the bottom edge, or the top when the target sits
- * low on the screen. Wider screens put it below the target, else above, else beside it,
+ * Where the card goes. Phones dock it to the top or bottom edge, whichever has more room
+ * around the target. Wider screens put it below the target, else above, else beside it,
  * else dock it; without a target it is centred. In right-to-left layouts the card lines up
  * with the target's right edge and "start" is the right side.
  */
@@ -106,9 +106,10 @@ export function placeCard(input: {
   };
   if (viewport.width < DOCK_BELOW) {
     if (!target) return { kind: 'dock', edge: 'bottom' };
-    const lowOnScreen = target.top + target.height / 2 > viewport.height / 2;
-    const coversBottom = target.top + target.height > viewport.height - card.height - MARGIN * 2;
-    return { kind: 'dock', edge: lowOnScreen && coversBottom ? 'top' : 'bottom' };
+    // The side with more free room around the target.
+    const above = target.top;
+    const below = viewport.height - (target.top + target.height);
+    return { kind: 'dock', edge: above > below ? 'top' : 'bottom' };
   }
   if (!target) return centred;
 
