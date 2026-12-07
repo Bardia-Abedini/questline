@@ -71,7 +71,7 @@ export function Tabs<V extends string>({
         role="tablist"
         aria-label={label}
         onKeyDown={onKeyDown}
-        className="flex max-w-full gap-1 overflow-x-auto border-b border-border [scrollbar-width:none]"
+        className="flex max-w-full gap-1 overflow-x-auto border-b-2 border-lip [scrollbar-width:none]"
       >
         {items.map((item, i) => {
           const selected = item.value === active;
@@ -89,16 +89,16 @@ export function Tabs<V extends string>({
               tabIndex={selected ? 0 : -1}
               onClick={() => select(item.value)}
               className={cx(
-                'relative -mb-px inline-flex min-h-11 shrink-0 items-center gap-2 border-b-[3px] px-3.5 font-bold transition-colors duration-150',
+                'relative -mb-0.5 inline-flex min-h-11 shrink-0 items-center gap-2 border-b-4 px-3.5 font-extrabold transition-colors duration-150',
                 selected
-                  ? 'border-primary text-text'
+                  ? 'border-primary text-primary'
                   : 'border-transparent text-muted hover:text-text',
               )}
             >
               {item.icon && <Icon name={item.icon} />}
               {item.label}
               {item.badge !== undefined && (
-                <span className="rounded-full bg-surface-3 px-2 text-xs leading-5 text-text">
+                <span className="rounded-[0.5rem] bg-surface-3 px-1.5 text-xs leading-5 font-extrabold text-text">
                   {item.badge}
                 </span>
               )}

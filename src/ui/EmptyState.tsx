@@ -25,12 +25,12 @@ export function EmptyState({
   return (
     <div
       className={cx(
-        'mx-auto flex max-w-md flex-col items-center gap-3 rounded-xl border border-dashed border-border-strong bg-surface/60 px-6 py-10 text-center',
+        'mx-auto flex max-w-md flex-col items-center gap-3 rounded-xl border-2 border-dashed border-border-strong bg-surface px-6 py-10 text-center',
         className,
       )}
     >
       {illustration ?? (
-        <div className="relative mb-1 grid size-20 place-items-center rounded-full bg-primary-soft text-primary shadow-sm">
+        <div className="relative mb-1 grid size-20 place-items-center rounded-full border-2 border-primary-soft-lip bg-primary-soft text-primary">
           <Icon name={icon} size={40} />
           <span aria-hidden className="absolute -end-1 top-1 text-gold">
             <Icon name="sparkle" size={18} filled />

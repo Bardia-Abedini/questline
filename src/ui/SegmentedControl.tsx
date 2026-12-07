@@ -67,7 +67,7 @@ export function SegmentedControl<V extends string>({
         role="radiogroup"
         aria-labelledby={labelId}
         onKeyDown={onKeyDown}
-        className="flex w-full flex-wrap gap-y-1 rounded-[1.375rem] border border-border bg-surface-2 p-1"
+        className="flex w-full flex-wrap gap-y-1 rounded-[1.125rem] border-2 border-lip bg-surface-2 p-1"
       >
         {options.map((o, i) => {
           const selected = o.value === value;
@@ -83,11 +83,13 @@ export function SegmentedControl<V extends string>({
               tabIndex={selected ? 0 : -1}
               onClick={() => onChange(o.value)}
               className={cx(
-                'inline-flex min-w-0 flex-auto items-center justify-center gap-1.5 rounded-full font-bold transition-[background-color,color,box-shadow] duration-150 ease-cozy',
+                'inline-flex min-w-0 flex-auto items-center justify-center gap-1.5 rounded-[0.75rem] border-2 font-extrabold transition-[background-color,color,box-shadow] duration-150 ease-cozy',
                 size === 'sm'
                   ? 'min-h-8 pointer-coarse:min-h-11 px-2.5 text-sm'
                   : 'min-h-11 px-3 text-sm sm:text-base',
-                selected ? 'bg-surface text-text shadow-sm' : 'text-muted hover:text-text',
+                selected
+                  ? 'border-primary bg-primary text-on-primary'
+                  : 'border-transparent text-muted hover:bg-surface hover:text-text',
               )}
             >
               {o.icon && <Icon name={o.icon} size="1.1em" />}

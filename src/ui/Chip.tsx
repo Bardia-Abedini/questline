@@ -7,15 +7,15 @@ export type ChipTone =
   'neutral' | 'primary' | 'accent' | 'xp' | 'gold' | 'success' | 'warning' | 'danger' | 'info';
 
 const TONES: Record<ChipTone, string> = {
-  neutral: 'bg-surface-2 text-text border-border',
-  primary: 'bg-primary-soft text-text border-primary/30',
-  accent: 'bg-accent-soft text-text border-accent/30',
-  xp: 'bg-xp-soft text-text border-xp/30',
-  gold: 'bg-gold-soft text-gold-text border-gold/30',
-  success: 'bg-success-soft text-success border-success/30',
-  warning: 'bg-warning-soft text-warning border-warning/30',
-  danger: 'bg-danger-soft text-danger border-danger/30',
-  info: 'bg-info-soft text-info border-info/30',
+  neutral: 'bg-surface-2 text-text border-lip',
+  primary: 'bg-primary-soft text-text border-primary/45',
+  accent: 'bg-accent-soft text-text border-accent/45',
+  xp: 'bg-xp-soft text-text border-xp/45',
+  gold: 'bg-gold-soft text-gold-text border-gold/50',
+  success: 'bg-success-soft text-success border-success/45',
+  warning: 'bg-warning-soft text-warning border-warning/45',
+  danger: 'bg-danger-soft text-danger border-danger/45',
+  info: 'bg-info-soft text-info border-info/45',
 };
 
 export interface ChipProps extends HTMLAttributes<HTMLSpanElement> {
@@ -44,8 +44,8 @@ export function Chip({
   return (
     <span
       className={cx(
-        'inline-flex max-w-full items-center gap-1 rounded-full border font-bold',
-        size === 'sm' ? 'px-2 py-0.5 text-xs' : 'px-2.5 py-1 text-sm',
+        'inline-flex max-w-full items-center gap-1 rounded-[0.625rem] border-2 font-extrabold',
+        size === 'sm' ? 'px-1.5 py-px text-xs' : 'px-2 py-0.5 text-sm',
         TONES[tone],
         className,
       )}
@@ -101,10 +101,10 @@ export function ToggleChip({
       disabled={disabled}
       onClick={() => onChange(!selected)}
       className={cx(
-        'inline-flex min-h-9 pointer-coarse:min-h-11 items-center gap-1.5 rounded-full border px-3.5 text-sm font-bold transition-colors duration-150',
+        'inline-flex min-h-9 pointer-coarse:min-h-11 items-center gap-1.5 rounded-[0.75rem] border-2 px-3.5 text-sm font-extrabold transition-[background-color,transform,box-shadow] duration-100 ease-out active:translate-y-[3px] active:shadow-none',
         selected
-          ? 'border-primary bg-primary text-on-primary shadow-sm'
-          : 'border-border-strong bg-surface text-text hover:bg-surface-2',
+          ? 'border-primary bg-primary text-on-primary shadow-[0_3px_0_var(--ql-primary-lip)]'
+          : 'border-border bg-surface text-text shadow-[0_3px_0_var(--ql-lip)] hover:bg-surface-2',
         'disabled:opacity-55',
         className,
       )}

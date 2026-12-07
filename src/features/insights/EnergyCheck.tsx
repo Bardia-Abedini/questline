@@ -72,15 +72,15 @@ export function EnergyCheck() {
               tabIndex={selected || (current < 0 && i === 0) ? 0 : -1}
               onClick={() => choose(level)}
               className={cx(
-                'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 text-sm font-bold transition-colors duration-150',
+                'inline-flex min-h-11 items-center gap-1.5 rounded-[0.875rem] border-2 px-3.5 text-sm font-extrabold transition-[background-color,transform,box-shadow] duration-100 ease-out active:translate-y-[3px] active:shadow-none',
                 selected
-                  ? 'border-accent bg-accent-soft text-text shadow-sm'
-                  : 'border-border bg-surface text-muted hover:text-text',
+                  ? 'border-accent-lip bg-accent text-on-accent shadow-[0_3px_0_var(--ql-accent-lip)]'
+                  : 'border-border bg-surface text-muted shadow-[0_3px_0_var(--ql-lip)] hover:text-text',
               )}
             >
               <Icon name={ICONS[level]} filled={selected} />
               {t(`energy.${level}`)}
-              {selected && <Icon name="check" size="1em" className="text-accent" />}
+              {selected && <Icon name="check" size="1em" />}
             </button>
           );
         })}

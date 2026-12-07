@@ -22,8 +22,6 @@
 
   /* Surfaces: morning cottage */
   --ql-bg: #fbf4e8;
-  --ql-bg-glow-1: #fde7c8;
-  --ql-bg-glow-2: #e8efdc;
   --ql-surface: #fffbf4;
   --ql-surface-2: #f4e9d8;
   --ql-surface-3: #ecdcc4;
@@ -76,9 +74,18 @@
   --ql-radius-md: 1rem;
   --ql-radius-lg: 1.5rem;
   --ql-radius-xl: 2rem;
-  --ql-shadow-sm: 0 1px 2px rgb(96 60 30 / 0.08), 0 1px 1px rgb(96 60 30 / 0.04);
-  --ql-shadow-md: 0 6px 18px -6px rgb(96 60 30 / 0.18), 0 2px 4px rgb(96 60 30 / 0.06);
-  --ql-shadow-lg: 0 18px 40px -12px rgb(80 48 20 / 0.28), 0 4px 10px rgb(80 48 20 / 0.08);
+  /* Tactile edges (derived from the palette above): a firm darker "lip" under pressable
+     things instead of soft blurred shadows. Shadows now mean "this sits on a lip". */
+  --ql-lip: #d9c3a1;
+  --ql-primary-lip: #73331a;
+  --ql-primary-soft-lip: #e7c2a5;
+  --ql-accent-lip: #3e5a33;
+  --ql-xp-lip: #573a7e;
+  --ql-gold-lip: #8d6410;
+  --ql-danger-lip: #e4b5a7;
+  --ql-shadow-sm: 0 2px 0 var(--ql-lip);
+  --ql-shadow-md: 0 4px 0 var(--ql-lip);
+  --ql-shadow-lg: 0 5px 0 var(--ql-lip);
 
   /* Type */
   --ql-font-body: 'Nunito', ui-rounded, 'Segoe UI', system-ui, sans-serif;
@@ -103,8 +110,6 @@
 [data-theme='dark'] {
   color-scheme: dark;
   --ql-bg: #1b1725;
-  --ql-bg-glow-1: #3a2a33;
-  --ql-bg-glow-2: #1f2a32;
   --ql-surface: #252031;
   --ql-surface-2: #2e283d;
   --ql-surface-3: #383049;
@@ -144,9 +149,16 @@
   --ql-cat-clay: #e0956d;
   --ql-cat-teal: #6fc6c0;
   --ql-cat-slate: #a7adb8;
-  --ql-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
-  --ql-shadow-md: 0 8px 22px -8px rgb(0 0 0 / 0.55), 0 2px 4px rgb(0 0 0 / 0.25);
-  --ql-shadow-lg: 0 20px 44px -12px rgb(0 0 0 / 0.65), 0 4px 10px rgb(0 0 0 / 0.3);
+  --ql-lip: #4a4060;
+  --ql-primary-lip: #b5703f;
+  --ql-primary-soft-lip: #33231a;
+  --ql-accent-lip: #6c9459;
+  --ql-xp-lip: #8f76bf;
+  --ql-gold-lip: #b88c2b;
+  --ql-danger-lip: #331d1d;
+  --ql-shadow-sm: 0 2px 0 var(--ql-lip);
+  --ql-shadow-md: 0 4px 0 var(--ql-lip);
+  --ql-shadow-lg: 0 5px 0 var(--ql-lip);
 }
 
 :root[data-text-size='large'] {
@@ -221,6 +233,13 @@
   --color-info-soft: var(--ql-info-soft);
   --color-focus: var(--ql-focus);
   --color-scrim: var(--ql-scrim);
+  --color-lip: var(--ql-lip);
+  --color-primary-lip: var(--ql-primary-lip);
+  --color-primary-soft-lip: var(--ql-primary-soft-lip);
+  --color-accent-lip: var(--ql-accent-lip);
+  --color-xp-lip: var(--ql-xp-lip);
+  --color-gold-lip: var(--ql-gold-lip);
+  --color-danger-lip: var(--ql-danger-lip);
 
   --radius-sm: var(--ql-radius-sm);
   --radius-md: var(--ql-radius-md);
@@ -249,10 +268,6 @@
     min-height: 100dvh;
     color: var(--ql-text);
     background-color: var(--ql-bg);
-    background-image:
-      radial-gradient(60rem 40rem at 110% -10%, var(--ql-bg-glow-1), transparent 60%),
-      radial-gradient(50rem 36rem at -20% 110%, var(--ql-bg-glow-2), transparent 60%);
-    background-attachment: fixed;
     font-family: var(--ql-font-body);
     letter-spacing: var(--ql-letter-spacing);
     line-height: var(--ql-line-height);
@@ -285,6 +300,45 @@
   ::selection {
     background: var(--ql-primary-soft);
     color: var(--ql-text);
+  }
+
+  /* Checkboxes: a chunky rounded box on a small lip; checked fills with the accent green. */
+  input[type='checkbox'] {
+    appearance: none;
+    display: inline-grid;
+    place-content: center;
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    margin: 0;
+    border: 2px solid var(--ql-border-strong);
+    border-radius: 0.5rem;
+    background: var(--ql-surface);
+    box-shadow: 0 3px 0 var(--ql-lip);
+    transition:
+      background-color var(--ql-duration) var(--ql-ease),
+      transform 100ms ease-out;
+  }
+  input[type='checkbox']::before {
+    content: '';
+    inline-size: 0.8em;
+    block-size: 0.8em;
+    background: var(--ql-on-accent);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3L13 4.5' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      center / contain no-repeat;
+    transform: scale(0);
+    transition: transform 120ms ease-out;
+  }
+  input[type='checkbox']:checked {
+    border-color: var(--ql-accent-lip);
+    background: var(--ql-accent);
+    box-shadow: 0 3px 0 var(--ql-accent-lip);
+  }
+  input[type='checkbox']:checked::before {
+    transform: scale(1);
+  }
+  input[type='checkbox']:active {
+    transform: translateY(3px);
+    box-shadow: none;
   }
 
   /* Icons that point "forward/back" flip in right-to-left layouts. */
@@ -353,4 +407,25 @@
 }
 @utility animate-sheet-in {
   animation: ql-sheet-in var(--ql-duration-slow) var(--ql-ease) both;
+}
+
+/*
+ * Section and card headings use the UI face at ExtraBold for crisp, list-like hierarchy;
+ * page titles (h1) keep Fraunces as the brand voice. Unlayered on purpose so it wins over
+ * the font-semibold utilities the screens already use.
+ */
+h1 {
+  font-weight: 700;
+}
+h2,
+h3 {
+  font-family: var(--ql-font-body);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+/* Vazirmatn ships up to 800: never synthesize a fake heavier weight for Persian. */
+[lang='fa'] h2,
+[lang='fa'] h3 {
+  font-weight: 800;
+  letter-spacing: 0;
 }
