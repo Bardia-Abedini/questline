@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { setPreferences, usePreferences } from '@/app/preferences/preferences';
 import { SettingsSection as CloudSettings } from '@/features/cloud/settings';
 import { SettingsSection as FocusSettings } from '@/features/focus/settings';
+import { DemoSettingsActions } from '@/features/demo/slots';
 import { SettingsSection as GameSettings } from '@/features/game/settings';
 import { useReplayOnboarding } from '@/features/onboarding/slots';
 import { SettingsSection as QuestsSettings } from '@/features/quests/settings';
@@ -184,6 +185,7 @@ export function SettingsPage() {
                 </div>
                 <p className="text-sm text-muted">{t('about.replay_hint')}</p>
               </div>
+              <DemoSettingsActions />
             </Card>
           </Section>
         </Group>
