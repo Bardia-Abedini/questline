@@ -4,6 +4,7 @@
 export * from './types';
 export { db, DB_NAME, SYNC_TABLES, SINGLETON_TABLES, QuestlineDB } from './db';
 export type { SingletonTableName } from './db';
+export { isDemoMode, DEMO_DB_NAME, DEMO_FLAG, DEMO_FRESH, DEMO_OFFER_TOUR } from './demo';
 export { clock, setClock } from './clock';
 export { newId, UUID_RE } from './ids';
 export { getCurrentUserId, setCurrentUserId } from './session';
