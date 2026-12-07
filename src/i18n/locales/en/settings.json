@@ -1,6 +1,6 @@
 {
   "title": "Settings",
-  "subtitle": "Make Questline feel like home.",
+  "subtitle": "Language, appearance, sound and your data.",
   "language": {
     "title": "Language",
     "label": "App language"
@@ -42,9 +42,8 @@
   "about": {
     "title": "About",
     "version": "Version {{version}}",
-    "body": "Questline turns real tasks into tiny quests. Your data lives on this device and works offline; signing in is optional and only adds sync between your devices.",
+    "body": "Questline is a task list with steps, a focus timer and rewards. Your data lives on this device and works offline; signing in is optional and only adds sync between your devices.",
     "replay": "Show the welcome again",
-    "replay_hint": "Walk through the four welcome screens once more. Nothing you have is changed.",
-    "made_with": "Made with care for brains that work differently."
+    "replay_hint": "Walk through the four welcome screens once more. Nothing you have is changed."
   }
 }

@@ -235,11 +235,11 @@ const TEXT = {
   en: {
     due_soon: (t: string | null) => ({
       title: 'Due soon',
-      body: t ? `“${t}” is due soon. One small step is enough.` : 'A quest is due soon.',
+      body: t ? `“${t}” is due soon.` : 'A quest is due soon.',
     }),
     daily_nudge: () => ({
       title: 'Time to quest',
-      body: 'Pick one tiny step. Starting is the win.',
+      body: 'Pick a step to start with.',
     }),
     paused: (t: string | null) => ({
       title: 'Your quest is paused',
@@ -251,11 +251,11 @@ const TEXT = {
   fa: {
     due_soon: (t: string | null) => ({
       title: 'مهلت نزدیک است',
-      body: t ? `مهلت «${t}» نزدیک است. یک قدم کوچک کافی است.` : 'مهلت یک ماموریت نزدیک است.',
+      body: t ? `مهلت «${t}» نزدیک است.` : 'مهلت یک ماموریت نزدیک است.',
     }),
     daily_nudge: () => ({
       title: 'وقت ماموریت است',
-      body: 'یک قدم کوچک انتخاب کن. شروع کردن خودش برد است.',
+      body: 'یک قدم برای شروع انتخاب کن.',
     }),
     paused: (t: string | null) => ({
       title: 'ماموریتت مکث شده',

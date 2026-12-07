@@ -13,8 +13,8 @@
     "streak_title": "Active days",
     "streak_value_one": "{{formatted}} day",
     "streak_value_other": "{{formatted}} days",
-    "streak_new": "Finish one small step to light the first day.",
-    "streak_active": "Today counts. Lovely work.",
+    "streak_new": "Finish one step to light the first day.",
+    "streak_active": "Today is already counted.",
     "streak_resting": "Resting. It waits for you and picks up when you return.",
     "streak_best": "Best: {{best}}"
   },
@@ -89,7 +89,7 @@
     "equip": "Use",
     "equipped": "In use",
     "need_more": "{{n}} more gold to go",
-    "need_more_hint": "Every step you finish brings it closer.",
+    "need_more_hint": "Finished steps and quests earn gold.",
     "locked": "Unlocks at level {{level}}",
     "locked_short": "Level {{level}}",
     "free": "Free",
@@ -139,7 +139,7 @@
     "removed_reward": "A reward"
   },
   "powerups": {
-    "intro": "Little boosts for when you want them. Never needed.",
+    "intro": "Optional boosts. Nothing needs them.",
     "owned": "You have {{n}}",
     "activate": "Use one",
     "active_until": "Working, {{time}} left",
@@ -164,7 +164,7 @@
   },
   "daily": {
     "title": "Daily quests",
-    "subtitle": "Optional little goals. Skip any of them, no problem.",
+    "subtitle": "Optional goals for today. Skipping one costs nothing.",
     "progress": "{{current}} of {{target}}",
     "reward": "+{{gold}} gold",
     "done": "Done",
@@ -269,7 +269,7 @@
     "title_lantern_bearer": "Lantern Bearer",
     "title_trailblazer": "Trailblazer",
     "title_cottage_sage": "Cottage Sage",
-    "title_legend": "Legend of Small Steps"
+    "title_legend": "Quest Legend"
   },
   "items": {
     "skin_1": "Porcelain",

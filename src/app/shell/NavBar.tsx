@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { NavLink } from 'react-router';
 import { cx, Icon } from '@/ui';
 import { NAV_ITEMS } from '../navigation';
+import { SidebarBrand } from './Brand';
 
 /** Bottom tab bar on phones. */
 export function BottomTabBar() {
@@ -53,10 +54,7 @@ export function SideBar() {
   const { t } = useTranslation('common');
   return (
     <aside className="sticky top-0 hidden h-dvh w-[var(--ql-sidebar-w)] shrink-0 flex-col gap-6 border-e-2 border-border bg-surface px-4 py-6 md:flex">
-      <div className="flex items-center gap-2.5 px-2">
-        <img src="/favicon.svg" alt="" width={36} height={36} className="rounded-md" />
-        <span className="font-display text-2xl font-semibold text-text">{t('app_name')}</span>
-      </div>
+      <SidebarBrand />
       <nav aria-label={t('nav.label')}>
         <ul className="flex flex-col gap-1">
           {NAV_ITEMS.map((item) => (
@@ -88,7 +86,6 @@ export function SideBar() {
           ))}
         </ul>
       </nav>
-      <p className="mt-auto px-2 text-sm text-faint">{t('tagline')}</p>
     </aside>
   );
 }

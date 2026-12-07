@@ -83,7 +83,6 @@ export function WeeklyRecapCard({
           </li>
         ))}
       </ul>
-      <p className="text-sm text-muted">{t('recap.cheer')}</p>
       {onDismiss && (
         <div>
           <Link to={PATHS.stats} className={buttonClass('secondary', 'sm')}>

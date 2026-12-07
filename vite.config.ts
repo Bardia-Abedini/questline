@@ -17,8 +17,7 @@ export default defineConfig({
       manifest: {
         name: 'Questline',
         short_name: 'Questline',
-        description:
-          'Turn real tasks into tiny quests. Start in two taps, get rewarded right away.',
+        description: 'A task list with steps, a focus timer and rewards. Works offline.',
         id: '/',
         theme_color: '#fbf4e8',
         background_color: '#fbf4e8',

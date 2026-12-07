@@ -140,7 +140,7 @@
   },
   "finish": {
     "title": "Quest complete!",
-    "body": "You finished “{{quest}}”. Every step of it.",
+    "body": "You finished “{{quest}}”.",
     "estimate": "Whole quest",
     "rewards": "Quest rewards",
     "today": "Back to Today",
@@ -194,7 +194,7 @@
   },
   "history": {
     "title": "Focus history",
-    "subtitle": "Every session counts, short ones too.",
+    "subtitle": "Your focus sessions, day by day.",
     "empty_title": "No sessions yet",
     "empty_body": "Your focus sessions will show up here, day by day.",
     "day_total": "{{time}} focused",

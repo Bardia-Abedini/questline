@@ -6,8 +6,8 @@
   "back": "Back",
   "welcome": {
     "title": "Welcome to Questline",
-    "body": "Real tasks become small quests. Start in two taps, get a reward right away. Days off never count against you.",
-    "point_steps": "Big tasks split into tiny steps",
+    "body": "Add what you need to do, start it in two taps and get a reward right away. Days off never count against you.",
+    "point_steps": "Big tasks split into steps",
     "point_start": "A focus timer that starts in two taps",
     "point_rewards": "XP, gold and a cozy home that grows with you",
     "language": "Language",
@@ -26,7 +26,7 @@
   },
   "quest": {
     "title": "Add your first quest",
-    "body": "Something small you could start today. Just a title is enough.",
+    "body": "Something you could start today. A title is enough.",
     "label": "Quest title",
     "placeholder": "For example: reply to one email",
     "examples": "Ideas",
@@ -38,8 +38,8 @@
   },
   "session": {
     "title": "Try just 5 minutes",
-    "body": "Starting is the hardest part, so let's make it tiny. A 5-minute focus timer begins on “{{quest}}”. Stopping early is always fine.",
-    "body_none": "Whenever you're ready, add a quest on Today and tap Start. Five minutes is a great first try.",
+    "body": "A 5-minute focus timer begins on “{{quest}}”. Stopping early is always fine.",
+    "body_none": "Whenever you're ready, add a quest on Today and tap Start.",
     "start": "Start 5 minutes",
     "later": "Not now",
     "done": "Go to Today"

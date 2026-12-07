@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Navigate, useNavigate, useSearchParams } from 'react-router';
 import { setPreferences, usePreferences } from '@/app/preferences/preferences';
+import { BrandMark } from '@/app/shell/Brand';
 import { focusPath, PATHS } from '@/app/routing';
 import { AvatarSvg } from '@/art/avatar/AvatarSvg';
 import { HAIR_SWATCHES, SKIN_SWATCHES } from '@/art/avatar/swatches';
@@ -169,7 +170,7 @@ function WelcomeScreen({ heading, onNext }: { heading: Heading; onNext: () => vo
   ] as const;
   return (
     <section className="flex flex-col gap-5">
-      <img src="/favicon.svg" alt="" width={72} height={72} className="rounded-xl shadow-md" />
+      <BrandMark size={72} />
       {heading(t('welcome.title'))}
       <p className="text-lg text-muted">{t('welcome.body')}</p>
       <ul className="flex flex-col gap-2">
