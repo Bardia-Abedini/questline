@@ -40,8 +40,8 @@ export function Button({
       disabled={disabled || loading}
       aria-busy={loading || undefined}
       className={cx(
-        'inline-flex select-none items-center justify-center font-bold',
-        'transition-[background-color,transform,box-shadow,filter] duration-150 ease-cozy',
+        'inline-flex select-none items-center justify-center font-extrabold',
+        'transition-[background-color,transform,box-shadow,filter] duration-100 ease-out',
         'disabled:cursor-not-allowed disabled:opacity-55',
         buttonVariants[variant],
         buttonSizes[size],

@@ -23,10 +23,7 @@ export function FocusFrame({
     <main
       id="main"
       tabIndex={-1}
-      className={cx(
-        'relative flex min-h-dvh flex-col bg-[radial-gradient(ellipse_at_top,var(--ql-bg-glow-1),transparent_60%),radial-gradient(ellipse_at_bottom,var(--ql-bg-glow-2),transparent_55%)] outline-none',
-        className,
-      )}
+      className={cx('relative flex min-h-dvh flex-col bg-bg outline-none', className)}
       style={{
         paddingTop: 'env(safe-area-inset-top)',
         paddingBottom: 'env(safe-area-inset-bottom)',
@@ -132,10 +129,7 @@ export function GuessVsActual({
   const { t } = useTranslation('focus');
   const { duration } = useFormat();
   return (
-    <section
-      aria-label={title}
-      className="w-full rounded-lg border border-border bg-surface/80 p-4 shadow-sm"
-    >
+    <section aria-label={title} className="w-full rounded-lg border-2 border-border bg-surface p-4">
       <h2 className="mb-3 text-center text-sm font-bold text-muted">{title}</h2>
       <dl className="grid grid-cols-2 gap-3 text-center">
         <div className="min-w-0 rounded-md bg-surface-2 px-2 py-3">

@@ -3,20 +3,20 @@
  * the whole game reads as one soft storybook world. All art is original, drawn in code as
  * inline SVG; no image files.
  *
- * LOOK
- * - Soft storybook: rounded shapes, no sharp corners (strokeLinejoin/strokeLinecap "round"),
- *   chunky friendly proportions, gentle colors. Nothing scary, sad, sick or aggressive.
- * - Every shape gets the INK outline (see STROKE) except tiny details (sparkles, blush,
- *   highlights, stitches) which have no outline.
+ * LOOK (flat style, 2026)
+ * - Flat and friendly: bold, simple, rounded shapes, chunky proportions, gentle colors.
+ *   Nothing scary, sad, sick or aggressive.
+ * - No outlines. Shapes are separated by colour, not by lines. `inkAvatar` and `inkRoom`
+ *   are kept as empty props so older call sites still compile; they draw nothing.
  * - Shading: at most one darker "shade" shape per part (same hue, darker), placed on the
- *   lower or far side. Light comes from the top start corner.
- * - Highlight: at most one small HIGHLIGHT shape (white at 35% opacity) per part.
- * - Colors: pick from PALETTE below. Use 2 or 3 colors per item plus INK. No gradients
- *   except the sky and lamp glow (already in the scenes).
- * - Theme: scene backgrounds (walls, sky, floor, glow) use the `--qa-*` CSS variables from
- *   src/art/art.css so they follow light (day) and dark (evening). Items themselves keep
- *   fixed colors so they look the same in both themes.
- * - Motion: only pets and a few glows move, through CSS classes in art.css (qa-breathe,
+ *   lower or far (end) side. No highlights, no gradients, no blur.
+ * - Lines are details only (stitches, strings, clock hands, plank seams), drawn in a darker
+ *   shade of the colour they sit on. INK is reserved for eyes, mouths and tiny marks.
+ * - Colors: pick from PALETTE below, 2 or 3 per item.
+ * - Theme: scene backgrounds (walls, sky, floor, light) use the `--qa-*` CSS variables from
+ *   src/art/art.css so they follow light (day) and dark (evening). Skies are two flat bands;
+ *   evening lamp light is a flat, translucent pool of colour.
+ * - Motion: only pets and a few lights move, through CSS classes in art.css (qa-breathe,
  *   qa-sway, qa-blink, qa-bob, qa-flicker). Reduced motion stops them automatically.
  *
  * AVATAR (bust portrait, viewBox 0 0 120 120, see AVATAR_ANCHORS)
@@ -40,7 +40,10 @@
  * always content: closed happy eyes or bright round eyes, small smile, never sad or sick.
  */
 
-/** Outline color for every shape (a warm dark brown, never pure black). */
+/** Facial details on the avatar (eyes, mouth, glasses) use the app's text color. */
+export const AVATAR_INK = '#3d2e25';
+
+/** Detail color for eyes and tiny marks in the cottage (a warm dark brown, never black). */
 export const INK = '#4a3428';
 
 /** Outline widths. */
@@ -53,24 +56,14 @@ export const STROKE = {
   detail: 1,
 } as const;
 
-/** White at this opacity for highlights. */
-export const HIGHLIGHT_OPACITY = 0.35;
+/** Retired: the flat style has no highlights. Kept at 0 for any old call site. */
+export const HIGHLIGHT_OPACITY = 0;
 
 /** Shared outline props for avatar parts. */
-export const inkAvatar = {
-  stroke: INK,
-  strokeWidth: STROKE.avatar,
-  strokeLinejoin: 'round',
-  strokeLinecap: 'round',
-} as const;
+export const inkAvatar = {} as const;
 
 /** Shared outline props for room items. */
-export const inkRoom = {
-  stroke: INK,
-  strokeWidth: STROKE.room,
-  strokeLinejoin: 'round',
-  strokeLinecap: 'round',
-} as const;
+export const inkRoom = {} as const;
 
 /**
  * The palette. Every color in an item comes from here (base / shade pairs). Names describe

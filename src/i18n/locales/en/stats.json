@@ -1,6 +1,6 @@
 {
   "title": "Stats",
-  "subtitle": "Your wins, gently counted.",
+  "subtitle": "Focus time, finished steps and XP over time.",
   "loading": "Gathering your stats…",
   "range": {
     "label": "Time range",
@@ -14,7 +14,7 @@
     "all": "so far"
   },
   "empty": {
-    "title": "Your story starts here",
+    "title": "No stats yet",
     "body": "Finish a step or a focus session and your stats will start to grow here.",
     "action": "Go to Today"
   },
@@ -121,7 +121,6 @@
     "badges_one": "You earned a badge",
     "badges_other": "You earned {{n}} badges",
     "estimates": "Your time guesses got closer to the real thing",
-    "cheer": "Every one of these counts. Here's to a gentle new week.",
     "see_stats": "See your stats",
     "dismiss": "Dismiss the weekly recap"
   }

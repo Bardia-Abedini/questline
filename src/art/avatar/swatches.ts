@@ -2,12 +2,12 @@ import type { HairSwatch, SkinSwatch } from './types';
 
 /** Skin tones. Ids are stored in `profile.avatar.skin`. All free. */
 export const SKIN_SWATCHES: Readonly<Record<string, SkinSwatch>> = {
-  skin_1: { base: '#fde6d3', shade: '#efcbb0', blush: '#f4a6a0' },
-  skin_2: { base: '#f6d0ae', shade: '#e6b48c', blush: '#ee9a8c' },
-  skin_3: { base: '#e9b48a', shade: '#d3966b', blush: '#e48874' },
-  skin_4: { base: '#c98c63', shade: '#ad714b', blush: '#d0715c' },
-  skin_5: { base: '#9a6544', shade: '#7f5034', blush: '#b85d4c' },
-  skin_6: { base: '#6b4430', shade: '#553424', blush: '#9a4c3f' },
+  skin_1: { base: '#fde4d0', shade: '#f1c5a6', blush: '#f59a92' },
+  skin_2: { base: '#f7cfa8', shade: '#e8af83', blush: '#ef9084' },
+  skin_3: { base: '#e9b083', shade: '#d18f61', blush: '#e57d6a' },
+  skin_4: { base: '#c98a5d', shade: '#a96c42', blush: '#d66b55' },
+  skin_5: { base: '#99623e', shade: '#7b4a2c', blush: '#c25a4a' },
+  skin_6: { base: '#6b422c', shade: '#51301e', blush: '#a8503f' },
 };
 
 /** Hair colors. Ids are stored in `profile.avatar.hair_color`. All free. */

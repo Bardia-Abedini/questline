@@ -184,7 +184,6 @@ export function SettingsPage() {
                 </div>
                 <p className="text-sm text-muted">{t('about.replay_hint')}</p>
               </div>
-              <p className="text-sm text-faint">{t('about.made_with')}</p>
             </Card>
           </Section>
         </Group>

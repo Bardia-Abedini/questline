@@ -141,7 +141,7 @@ function ActiveCard({
             to={questPath(quest.id)}
             className={
               top
-                ? 'block text-xl font-semibold break-words text-text hover:underline'
+                ? 'block text-xl font-extrabold break-words text-text hover:underline'
                 : 'block font-bold break-words text-text hover:underline'
             }
           >

@@ -1,6 +1,6 @@
 {
   "title": "Quests",
-  "subtitle": "Everything you might do, waiting calmly until you pick it.",
+  "subtitle": "Quests waiting until you pick them.",
   "loading": "Loading…",
   "tabs": {
     "label": "Quest lists",
@@ -27,7 +27,7 @@
     "inbox_title": "Inbox is empty",
     "inbox_body": "Press + or Q anytime to catch a thought in one line. It lands here to sort later.",
     "done_title": "Finished quests gather here",
-    "done_body": "Every step you check off counts. Your first finished quest will show up here.",
+    "done_body": "Your first finished quest will show up here.",
     "archived_title": "Nothing archived",
     "archived_body": "Quests you set aside rest here. You can bring any of them back.",
     "filtered_title": "No quests match",
@@ -39,7 +39,7 @@
     "waiting_empty": "Nothing else is waiting."
   },
   "inbox": {
-    "hint": "Turn a captured thought into a real quest, or send it straight to the backlog.",
+    "hint": "Turn a captured thought into a quest, or send it straight to the backlog.",
     "sort": "Sort",
     "sort_for": "Sort “{{title}}” into a quest",
     "to_backlog_for": "Move “{{title}}” to the backlog"
@@ -102,7 +102,7 @@
     "up_next": "Up next",
     "next_step": "Next: {{step}}",
     "empty_title": "Pick a quest for today",
-    "empty_body": "Add a new quest or choose one from your backlog. Small is perfect.",
+    "empty_body": "Add a new quest or choose one from your backlog.",
     "pick_backlog": "Pick from backlog",
     "brain_dump": "Brain dump",
     "calendar": "Day view",
@@ -120,7 +120,7 @@
     "from_template": "Start from a template",
     "no_template": "No template",
     "steps": "Steps",
-    "steps_hint": "Optional. Tiny steps make starting easier.",
+    "steps_hint": "Optional. Steps make starting easier.",
     "add_step": "Add a step",
     "add_another_step": "Add another step",
     "add_step_placeholder": "e.g. Open the document",
@@ -166,7 +166,7 @@
   "first_step": {
     "hint": "Starting is easiest with a first step under 5 minutes. This one is about {{minutes}}. Want to make it smaller?",
     "shrink": "Shrink it for me",
-    "add_tiny": "Add a tiny first step"
+    "add_tiny": "Add a 2-minute first step"
   },
   "estimate": {
     "suggestion": "You usually take about {{ratio}}× your guess. Use {{minutes}} instead?",

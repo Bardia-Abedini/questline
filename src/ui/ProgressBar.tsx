@@ -18,8 +18,8 @@ export interface ProgressBarProps {
 }
 
 const FILL: Record<ProgressTone, string> = {
-  xp: 'bg-[linear-gradient(90deg,var(--ql-xp),color-mix(in_oklab,var(--ql-xp)_70%,white))]',
-  gold: 'bg-[linear-gradient(90deg,var(--ql-gold),color-mix(in_oklab,var(--ql-gold)_70%,white))]',
+  xp: 'bg-xp',
+  gold: 'bg-gold',
   accent: 'bg-accent',
   primary: 'bg-primary',
 };
@@ -29,7 +29,7 @@ const TRACK: Record<ProgressTone, string> = {
   accent: 'bg-accent-soft',
   primary: 'bg-primary-soft',
 };
-const HEIGHT = { xs: 'h-1.5', sm: 'h-2.5', md: 'h-3.5', lg: 'h-5' };
+const HEIGHT = { xs: 'h-2.5', sm: 'h-3.5', md: 'h-5', lg: 'h-6' };
 
 /**
  * Progress bar (the XP bar). Fills from the start side, so it follows RTL.
@@ -64,7 +64,15 @@ export function ProgressBar({
             FILL[tone],
           )}
           style={{ inlineSize: `${ratio * 100}%` }}
-        />
+        >
+          {/* A flat highlight strip along the top of the fill (flat colour). */}
+          {size !== 'xs' && ratio > 0.04 && (
+            <span
+              aria-hidden
+              className="absolute inset-x-1.5 top-[22%] h-[26%] rounded-full bg-white/30"
+            />
+          )}
+        </div>
       </div>
       {children}
     </div>

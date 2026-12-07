@@ -48,14 +48,14 @@ export function Toggle({
           'relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 transition-colors duration-200 ease-cozy',
           // A 44px touch area around the 32px switch.
           'before:absolute before:-inset-1.5 before:content-[""]',
-          checked ? 'border-accent bg-accent' : 'border-border-strong bg-surface-3',
+          checked ? 'border-accent-lip bg-accent' : 'border-border-strong bg-surface-3',
           'disabled:opacity-55',
         )}
       >
         <span
           aria-hidden
           className={cx(
-            'absolute top-0.5 size-6 rounded-full bg-surface shadow-md transition-[inset-inline-start] duration-200 ease-cozy',
+            'absolute top-0.5 size-6 rounded-full border-2 border-border-strong bg-surface transition-[inset-inline-start] duration-200 ease-cozy',
             checked ? 'start-[calc(100%-1.625rem)]' : 'start-0.5',
           )}
         />

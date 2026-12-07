@@ -14,11 +14,11 @@ export interface CardProps extends HTMLAttributes<HTMLElement> {
 }
 
 const TONES: Record<CardTone, string> = {
-  default: 'bg-surface border border-border shadow-sm',
-  sunken: 'bg-surface-2 border border-transparent',
-  highlight: 'bg-primary-soft border border-primary/25',
-  xp: 'bg-xp-soft border border-xp/20',
-  gold: 'bg-gold-soft border border-gold/25',
+  default: 'bg-surface border-2 border-border',
+  sunken: 'bg-surface-2 border-2 border-transparent',
+  highlight: 'bg-primary-soft border-2 border-primary/40',
+  xp: 'bg-xp-soft border-2 border-xp/25',
+  gold: 'bg-gold-soft border-2 border-gold/35',
 };
 
 const PADDING = { none: '', sm: 'p-3', md: 'p-4 sm:p-5', lg: 'p-6 sm:p-8' };
@@ -40,7 +40,7 @@ export function Card({
         TONES[tone],
         PADDING[padding],
         interactive &&
-          'transition-[transform,box-shadow] duration-150 ease-cozy hover:-translate-y-0.5 hover:shadow-md',
+          'shadow-[0_4px_0_var(--ql-lip)] transition-[transform,box-shadow,border-color] duration-100 ease-out hover:border-border-strong/50 active:translate-y-1 active:shadow-none',
         className,
       )}
       {...rest}
@@ -49,5 +49,5 @@ export function Card({
 }
 
 export function CardTitle({ className, ...rest }: HTMLAttributes<HTMLHeadingElement>) {
-  return <h3 className={cx('text-lg font-semibold text-text', className)} {...rest} />;
+  return <h3 className={cx('text-lg font-black text-text', className)} {...rest} />;
 }

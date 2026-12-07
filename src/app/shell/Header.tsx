@@ -25,7 +25,7 @@ export function Header() {
 
   return (
     <header
-      className="sticky top-0 z-30 border-b border-border/70 bg-bg/85 backdrop-blur-md"
+      className="sticky top-0 z-30 border-b-2 border-border bg-bg"
       style={{ paddingTop: 'env(safe-area-inset-top)' }}
     >
       <div
@@ -62,7 +62,7 @@ export function Header() {
 
         <div className="ms-auto flex shrink-0 items-center gap-1.5 sm:gap-2">
           <span
-            className="inline-flex items-center gap-1 rounded-full bg-gold-soft px-2 py-1 text-sm font-extrabold text-gold-text"
+            className="inline-flex items-center gap-1 rounded-[0.75rem] border-2 border-gold/60 bg-gold-soft px-2 py-0.5 text-sm font-extrabold text-gold-text"
             title={t('header.gold')}
             data-testid="header-gold"
           >
@@ -72,8 +72,10 @@ export function Header() {
           </span>
           <span
             className={cx(
-              'inline-flex items-center gap-1 rounded-full px-2 py-1 text-sm font-extrabold',
-              resting ? 'bg-surface-2 text-muted' : 'bg-primary-soft text-streak',
+              'inline-flex items-center gap-1 rounded-[0.75rem] border-2 px-2 py-0.5 text-sm font-extrabold',
+              resting
+                ? 'border-border bg-surface-2 text-muted'
+                : 'border-primary/40 bg-primary-soft text-streak',
             )}
             title={resting ? t('header.streak_resting') : t('header.streak')}
             data-testid="header-streak"

@@ -129,7 +129,7 @@ export function QuestDetailPage() {
         <Card tone="highlight" className="flex flex-col gap-3">
           <div className="min-w-0">
             <p className="text-sm font-bold text-muted">{t('detail.next_step')}</p>
-            <p className="text-lg font-semibold break-words">{next.title}</p>
+            <p className="text-lg font-extrabold break-words">{next.title}</p>
           </div>
           <Button
             size="lg"

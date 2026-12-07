@@ -77,12 +77,15 @@
 .qg-glow {
   animation: qg-glow 1.6s ease-in-out 2;
 }
+/* A flat "pop" instead of a blurred glow: the badge grows and a gold ring flashes. */
 @keyframes qg-glow {
   0%,
   100% {
-    filter: drop-shadow(0 0 0 transparent);
+    transform: scale(1);
+    box-shadow: 0 0 0 0 var(--ql-gold);
   }
   50% {
-    filter: drop-shadow(0 0 10px var(--ql-gold));
+    transform: scale(1.08);
+    box-shadow: 0 0 0 3px var(--ql-gold);
   }
 }

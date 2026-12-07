@@ -131,7 +131,7 @@ export function Dialog({
     >
       <div
         aria-hidden
-        className="absolute inset-0 animate-fade-in bg-scrim backdrop-blur-[2px]"
+        className="absolute inset-0 animate-fade-in bg-scrim"
         onClick={dismissOnBackdrop ? () => onCloseRef.current() : undefined}
       />
       <div
@@ -142,7 +142,7 @@ export function Dialog({
         aria-describedby={description ? descId : undefined}
         tabIndex={-1}
         className={cx(
-          'relative flex max-h-[92dvh] w-full flex-col bg-surface text-text shadow-lg outline-none',
+          'relative flex max-h-[92dvh] w-full flex-col border-2 border-border bg-surface text-text outline-none',
           sheet
             ? 'animate-sheet-in rounded-t-xl pb-[env(safe-area-inset-bottom)] sm:animate-rise-in sm:rounded-xl sm:pb-0'
             : 'animate-rise-in rounded-xl',
@@ -181,7 +181,7 @@ export function Dialog({
           <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4 sm:px-6">{children}</div>
         )}
         {footer && (
-          <div className="flex flex-wrap justify-end gap-2 border-t border-border px-5 py-4 sm:px-6">
+          <div className="flex flex-wrap justify-end gap-2 border-t-2 border-border px-5 py-4 sm:px-6">
             {footer}
           </div>
         )}

@@ -98,18 +98,8 @@ export function Companion({
         ) : (
           /* open book held up */
           <g>
-            <path
-              d="M19 44q6.5-3 13 0v-8q-6.5-3-13 0z"
-              fill="var(--ql-surface-2)"
-              stroke="var(--ql-border-strong)"
-              strokeWidth="0.8"
-            />
-            <path
-              d="M45 44q-6.5-3-13 0v-8q6.5-3 13 0z"
-              fill="var(--ql-surface-2)"
-              stroke="var(--ql-border-strong)"
-              strokeWidth="0.8"
-            />
+            <path d="M19 44q6.5-3 13 0v-8q-6.5-3-13 0z" fill="var(--ql-surface-3)" />
+            <path d="M45 44q-6.5-3-13 0v-8q6.5-3 13 0z" fill="var(--ql-surface-3)" />
             <path
               d="M22 39q4-1.5 8 0M22 41.5q4-1.5 8 0M34 39q4-1.5 8 0"
               stroke="var(--ql-text-faint)"

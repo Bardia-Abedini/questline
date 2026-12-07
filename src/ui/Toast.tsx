@@ -38,7 +38,7 @@ function ToastCard({ toast }: { toast: ToastItem }) {
         <Icon name={toast.icon ?? tone.icon} size={22} />
       </span>
       <div className="min-w-0 flex-1">
-        <p className="font-bold">{toast.title}</p>
+        <p className="font-extrabold">{toast.title}</p>
         {toast.description && <p className="text-sm text-muted">{toast.description}</p>}
       </div>
       {toast.action && (

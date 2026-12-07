@@ -1,17 +1,9 @@
-import { HIGHLIGHT_OPACITY, INK, inkRoom, PALETTE } from '../style';
+import { INK, inkRoom, PALETTE } from '../style';
 
 /**
  * Room decorations. Each draws in its slot's local box (see slots.ts for sizes); floor
  * items stand on the bottom edge. Names say slot first: `Bunting…`, `WallLeft…`, ...
  */
-
-const shine = {
-  fill: 'none',
-  stroke: '#fff',
-  strokeOpacity: HIGHLIGHT_OPACITY,
-  strokeWidth: 2.5,
-  strokeLinecap: 'round',
-} as const;
 
 /* ------------------------------------------------------------ bunting 312 x 30 */
 
@@ -81,8 +73,8 @@ export function BuntingFairyLights() {
 export function WallLeftLandscape() {
   return (
     <g>
-      <path d="M18 8 L32 -2 L46 8" fill="none" stroke={INK} strokeWidth="1.2" />
-      <circle cx="32" cy="-2" r="1.6" fill={INK} />
+      <path d="M18 8 L32 -2 L46 8" fill="none" stroke={PALETTE.woodShade} strokeWidth="1.4" />
+      <circle cx="32" cy="-2" r="1.8" fill={PALETTE.woodShade} />
       <rect x="4" y="6" width="56" height="46" rx="4" fill={PALETTE.woodLight} {...inkRoom} />
       <rect
         x="10"
@@ -97,7 +89,6 @@ export function WallLeftLandscape() {
       <circle cx="44" cy="20" r="4" fill={PALETTE.honey} />
       <path d="M10 38 Q22 26 34 36 Q44 28 54 34 L54 46 L10 46 Z" fill={PALETTE.moss} />
       <path d="M10 42 Q26 34 40 42 Q48 38 54 41 L54 46 L10 46 Z" fill={PALETTE.mossShade} />
-      <path d="M8 14 L8 26" {...shine} />
     </g>
   );
 }
@@ -106,8 +97,8 @@ export function WallLeftLandscape() {
 export function WallLeftMirror() {
   return (
     <g>
-      <path d="M22 6 L32 -2 L42 6" fill="none" stroke={INK} strokeWidth="1.2" />
-      <circle cx="32" cy="-2" r="1.6" fill={INK} />
+      <path d="M22 6 L32 -2 L42 6" fill="none" stroke={PALETTE.woodShade} strokeWidth="1.4" />
+      <circle cx="32" cy="-2" r="1.8" fill={PALETTE.woodShade} />
       <circle cx="32" cy="29" r="25" fill={PALETTE.honey} {...inkRoom} />
       <circle cx="32" cy="29" r="19" fill="#dcedf2" {...inkRoom} strokeWidth="1" />
       <path
@@ -257,8 +248,8 @@ export function WindowCandles() {
 export function LampLantern() {
   return (
     <g>
-      <path d="M18 0 L18 18" stroke={INK} strokeWidth="1.5" />
-      <circle cx="18" cy="16" r="3" fill="none" stroke={INK} strokeWidth="1.5" />
+      <path d="M18 0 L18 18" stroke={PALETTE.slate} strokeWidth="1.6" />
+      <circle cx="18" cy="16" r="3" fill="none" stroke={PALETTE.slate} strokeWidth="1.6" />
       <circle
         className="qa-night qa-glow qa-flicker"
         cx="18"
@@ -284,7 +275,7 @@ export function LampLantern() {
 export function LampPaperGlobe() {
   return (
     <g>
-      <path d="M18 0 L18 22" stroke={INK} strokeWidth="1.5" />
+      <path d="M18 0 L18 22" stroke={PALETTE.slate} strokeWidth="1.6" />
       <circle
         className="qa-night qa-glow qa-flicker"
         cx="18"
@@ -301,7 +292,6 @@ export function LampPaperGlobe() {
         stroke={PALETTE.oatShade}
         strokeWidth="1"
       />
-      <path d="M10 30 Q13 27 17 26" {...shine} stroke={PALETTE.honey} strokeOpacity="0.6" />
     </g>
   );
 }
@@ -333,7 +323,6 @@ export function CornerPlant() {
       />
       <path d="M9 94 L6 68 L38 68 L35 94 Z" fill={PALETTE.rust} {...inkRoom} />
       <rect x="4" y="64" width="36" height="8" rx="3" fill={PALETTE.rustShade} {...inkRoom} />
-      <path d="M11 76 L12 88" {...shine} />
     </g>
   );
 }
@@ -354,7 +343,6 @@ export function CornerFloorLamp() {
       <ellipse cx="22" cy="91" rx="13" ry="3.5" fill={PALETTE.bark} {...inkRoom} />
       <path d="M8 30 L14 6 L30 6 L36 30 Z" fill={PALETTE.rose} {...inkRoom} />
       <path d="M8 30 L36 30" stroke={PALETTE.roseShade} strokeWidth="3" strokeDasharray="2 2" />
-      <path d="M16 10 L13 24" {...shine} />
     </g>
   );
 }
@@ -384,7 +372,7 @@ export function TableTea() {
       <path
         d="M48 32 C54 30 56 24 58 22"
         fill="none"
-        stroke={INK}
+        stroke={PALETTE.skyShade}
         strokeWidth="5"
         strokeLinecap="round"
       />
@@ -399,10 +387,9 @@ export function TableTea() {
       <path d="M26 22 Q34 15 42 22 Z" fill={PALETTE.skyShade} {...inkRoom} />
       <circle cx="34" cy="16" r="2.5" fill={PALETTE.honey} {...inkRoom} strokeWidth="1" />
       <circle cx="34" cy="33" r="4" fill={PALETTE.snow} opacity="0.7" />
-      <path d="M24 30 Q25 26 28 25" {...shine} />
       {/* cup */}
       <path d="M60 36 L62 45 L72 45 L74 36 Z" fill={PALETTE.cream} {...inkRoom} />
-      <path d="M74 38 C78 38 78 43 73 43" fill="none" stroke={INK} strokeWidth="1.5" />
+      <path d="M74 38 C78 38 78 43 73 43" fill="none" stroke={PALETTE.creamShade} strokeWidth="2" />
       <path
         d="M64 30 Q62 26 65 23 M70 30 Q68 26 71 23"
         fill="none"
@@ -477,7 +464,6 @@ export function SeatArmchair() {
         strokeLinecap="round"
       />
       <path d="M16 56 C14 20 22 8 50 8 C78 8 86 20 84 56 Z" fill={PALETTE.rust} {...inkRoom} />
-      <path d="M30 16 Q40 12 50 12" {...shine} />
       <rect x="10" y="50" width="80" height="26" rx="10" fill={PALETTE.rustShade} {...inkRoom} />
       <rect x="2" y="38" width="22" height="42" rx="11" fill={PALETTE.rust} {...inkRoom} />
       <rect x="76" y="38" width="22" height="42" rx="11" fill={PALETTE.rust} {...inkRoom} />
@@ -508,7 +494,6 @@ export function SeatBeanbag() {
         strokeWidth="2"
         strokeLinecap="round"
       />
-      <path d="M28 40 Q40 30 54 31" {...shine} />
       <path d="M50 26 L54 33 L58 26" fill="none" stroke={PALETTE.plumShade} strokeWidth="1.5" />
     </g>
   );
@@ -578,7 +563,7 @@ export function FloorBooks() {
         strokeWidth="1"
       />
       <path d="M20 2 L21 12 L31 12 L32 2 Z" fill={PALETTE.sage} {...inkRoom} />
-      <path d="M32 4 C37 4 37 10 31 10" fill="none" stroke={INK} strokeWidth="1.5" />
+      <path d="M32 4 C37 4 37 10 31 10" fill="none" stroke={PALETTE.sageShade} strokeWidth="2" />
     </g>
   );
 }
@@ -610,8 +595,8 @@ export function FloorYarnBasket() {
 export function WallLeftPressedFlowers() {
   return (
     <g>
-      <path d="M18 8 L32 -2 L46 8" fill="none" stroke={INK} strokeWidth="1.2" />
-      <circle cx="32" cy="-2" r="1.6" fill={INK} />
+      <path d="M18 8 L32 -2 L46 8" fill="none" stroke={PALETTE.woodShade} strokeWidth="1.4" />
+      <circle cx="32" cy="-2" r="1.8" fill={PALETTE.woodShade} />
       <rect x="4" y="6" width="56" height="46" rx="4" fill={PALETTE.wood} {...inkRoom} />
       <rect
         x="10"
@@ -638,14 +623,11 @@ export function WallLeftPressedFlowers() {
           cy={18 + Math.sin((a * Math.PI) / 180) * 3.4}
           r="3"
           fill={PALETTE.rose}
-          stroke={INK}
-          strokeWidth="0.8"
         />
       ))}
       <circle cx="32" cy="18" r="2" fill={PALETTE.honey} />
-      <circle cx="18" cy="38" r="2.6" fill={PALETTE.lilac} stroke={INK} strokeWidth="0.8" />
-      <circle cx="46" cy="38" r="2.6" fill={PALETTE.lilac} stroke={INK} strokeWidth="0.8" />
-      <path d="M8 14 L8 26" {...shine} />
+      <circle cx="18" cy="38" r="2.6" fill={PALETTE.lilac} />
+      <circle cx="46" cy="38" r="2.6" fill={PALETTE.lilac} />
     </g>
   );
 }
@@ -680,7 +662,6 @@ export function WallRightPlantHanger() {
       </g>
       <path d="M17 26 L49 26 L45 40 Q33 45 21 40 Z" fill={PALETTE.rust} {...inkRoom} />
       <rect x="15" y="23" width="36" height="6" rx="3" fill={PALETTE.rustShade} {...inkRoom} />
-      <path d="M21 32 L22 37" {...shine} />
     </g>
   );
 }
@@ -709,7 +690,6 @@ export function WindowGoldfishBowl() {
       <circle cx="36" cy="14" r="1.1" fill={INK} />
       <circle cx="42" cy="9" r="1.2" fill={PALETTE.snow} opacity="0.7" />
       <circle cx="45" cy="6" r="0.9" fill={PALETTE.snow} opacity="0.7" />
-      <path d="M15 13 Q14 18 17 21" {...shine} />
     </g>
   );
 }
@@ -718,7 +698,7 @@ export function WindowGoldfishBowl() {
 export function CornerUmbrellaStand() {
   const handle = (d: string, color: string) => (
     <g>
-      <path d={d} fill="none" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+      <path d={d} fill="none" stroke={PALETTE.slate} strokeWidth="5" strokeLinecap="round" />
       <path d={d} fill="none" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
     </g>
   );
@@ -756,7 +736,6 @@ export function CornerUmbrellaStand() {
       <path d="M7 94 L5 60 L39 60 L37 94 Z" fill={PALETTE.teal} {...inkRoom} />
       <rect x="3" y="56" width="38" height="8" rx="3" fill={PALETTE.tealShade} {...inkRoom} />
       <path d="M6 78 L38 78" stroke={PALETTE.tealShade} strokeWidth="2" />
-      <path d="M11 68 L12 86" {...shine} />
     </g>
   );
 }
@@ -813,7 +792,6 @@ export function TableWritingDesk() {
         {...inkRoom}
         strokeWidth="1.2"
       />
-      <path d="M65 38 L65 42" {...shine} strokeWidth="1.6" />
     </g>
   );
 }
@@ -822,7 +800,13 @@ export function TableWritingDesk() {
 export function SeatRockingChair() {
   return (
     <g>
-      <path d="M6 80 Q50 94 94 80" fill="none" stroke={INK} strokeWidth="7" strokeLinecap="round" />
+      <path
+        d="M6 80 Q50 94 94 80"
+        fill="none"
+        stroke={PALETTE.woodShade}
+        strokeWidth="7"
+        strokeLinecap="round"
+      />
       <path
         d="M6 80 Q50 94 94 80"
         fill="none"
@@ -846,7 +830,6 @@ export function SeatRockingChair() {
       <rect x="14" y="36" width="9" height="26" rx="4.5" fill={PALETTE.wood} {...inkRoom} />
       <rect x="77" y="36" width="9" height="26" rx="4.5" fill={PALETTE.wood} {...inkRoom} />
       <rect x="18" y="52" width="64" height="13" rx="6.5" fill={PALETTE.rose} {...inkRoom} />
-      <path d="M26 56 Q36 54 48 55" {...shine} />
       <circle cx="50" cy="58.5" r="1.4" fill={PALETTE.roseShade} />
     </g>
   );
@@ -868,7 +851,6 @@ export function FloorFrontCushions() {
         {...inkRoom}
         transform="rotate(-4 27 19)"
       />
-      <path d="M14 18 Q22 15 30 16" {...shine} />
       <rect
         x="17"
         y="3"

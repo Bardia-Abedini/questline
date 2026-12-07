@@ -5,9 +5,9 @@
     "low": "Low",
     "medium": "Okay",
     "high": "High",
-    "hint_low": "Small, gentle steps will come first.",
+    "hint_low": "Short, easy quests come first.",
     "hint_medium": "A steady mix it is.",
-    "hint_high": "Bigger steps are welcome right now.",
+    "hint_high": "Bigger quests come first.",
     "change_hint": "Tap another one any time it changes."
   },
   "what_now": {

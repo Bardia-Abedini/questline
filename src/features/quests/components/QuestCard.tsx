@@ -35,7 +35,7 @@ export function QuestCard({
         <div className="min-w-0 flex-1">
           <Link
             to={questPath(quest.id)}
-            className="block font-bold break-words text-text hover:text-primary hover:underline"
+            className="block font-extrabold break-words text-text hover:text-primary hover:underline"
           >
             {quest.title}
           </Link>
